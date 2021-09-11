@@ -34,9 +34,9 @@ const App = () => {
 ## Push notifications
 
 One reason you might want an app, is for its native features, such as push notifications.\
-Of course, PWAs have push notifications to, but their support on IOS is poor.
+Of course, [PWAs](https://wikipedia.org/wiki/Progressive_web_application) have push notifications too, but their support on IOS is poor.
 
-Thanks to the [expo-notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) package, we can easily ask for notifications access. 
+Thanks to the [expo-notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) package, we can easily ask for notifications access on any device. 
 
 ### Request Token
 
@@ -53,25 +53,57 @@ That's why we recommend setting a timeout of 1 / 1.5 minutes, after which you se
 
 ```tsx
 const App = () => {
- const [requestNotif, setRequestNotif] = useState<boolean>(false);
+  const [requestNotif, setRequestNotif] = useState<boolean>(false);
 
   useEffect(() => {
     // Request Notifications after 1 minute
-    console.log("will request notifications in 1 minute")
-    setTimeout(() => {
-      console.log("requesting notifications")
-      setRequestNotif(true)
-    }, 60 * 1000);
+    setTimeout(() => setRequestNotif(true), 60 * 1000);
   }, [])
 
   return <WebApp requestNotificationPermission={requestNotif} />
-
+}
 ```
-
+---
 ### Get Token
 
+Once you requested the token, you need to get it.
+For this, use the `onPushRegistered` prop.
+
+|Name|Required|Default Value|Type|
+|--|--|--|--|
+|onPushRegistered|false|empty function|[TOnPushRegistered](https://github.com/fashionstudio/react-native-web-app/blob/81a6cbdb4f8c32eda5a5ffb60e8060765163b547/src/types.ts#L5)|
+
+Example: 
+
+```tsx
+<WebApp 
+   requestNotificationPermission
+   onPushRegistered={({ pushToken, error }) => {
+     if (error)
+       return console.error("Error while push registration:", error);
+
+     console.log("new push token", pushToken)
+   }}
+/>
+```
+---
 ### How to use a Token
 
+Expo has a complete documentation on how to use their tokens. [Read it here.](https://docs.expo.dev/push-notifications/sending-notifications/)
+
 ## Inject JS
+
+Here is how to inject custom JS when the website is loading.
+
+|Name|Required|Default Value|Type|
+|--|--|--|--|
+|customJSInjection|false|empty string|`string`|
+
+Example:
+```tsx
+<WebApp customJSInjection={`
+   alert("I'm alerting this from the website");
+   document
+```
 
 ## Custom Events
