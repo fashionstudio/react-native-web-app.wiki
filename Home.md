@@ -1,10 +1,11 @@
 ## React Native Web App
 
-Instead of repeating over and over the same process of creating an app using a web view, this library does everything for you. Only import it and pass in options.
+Instead of repeating over and over the same process of creating an app using a web view, this library does everything for you.\
+Only download it and pass in your options.
 
 This is made for Fashion Studio's apps, but can be used for any other project.
 
-It supports:
+It automatically supports:
 - [ ] Tracking Transparency
 - [x] Custom Events (like user authentication)
 - [x] Apple Pay
