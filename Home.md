@@ -1,4 +1,4 @@
-## React Native Web App
+**Welcome to React Native Web App's documentation!**
 
 Instead of repeating over and over the same process of creating an app using a web view, this library does everything for you.\
 Only download it and pass in your options.
