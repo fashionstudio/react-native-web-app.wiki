@@ -6,7 +6,7 @@ Only download it and pass in your options.
 This is made for Fashion Studio's apps, but can be used for any other project.
 
 It automatically supports:
-- [ ] Tracking Transparency
+- [x] Tracking Transparency
 - [x] Custom Events (like user authentication)
 - [x] Apple Pay
 - [x] Push Notifications
