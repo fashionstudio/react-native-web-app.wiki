@@ -29,10 +29,10 @@ This is project is used in Fashion Studio's apps, and can be used for any other 
 
 The documentation is available on [our wiki](https://github.com/fashionstudio/react-native-web-app/wiki).
 
-[Home](https://github.com/fashionstudio/react-native-web-app/wiki)
-[Installation](https://github.com/fashionstudio/react-native-web-app/wiki/1.-Installation)
-[Quick Start](https://github.com/fashionstudio/react-native-web-app/wiki/2.-Quick-Start)
-[Props](https://github.com/fashionstudio/react-native-web-app/wiki/3.-Props)
+[Home](https://github.com/fashionstudio/react-native-web-app/wiki)\
+[Installation](https://github.com/fashionstudio/react-native-web-app/wiki/1.-Installation)\
+[Quick Start](https://github.com/fashionstudio/react-native-web-app/wiki/2.-Quick-Start)\
+[Props](https://github.com/fashionstudio/react-native-web-app/wiki/3.-Props)\
 [Complete Example](https://github.com/fashionstudio/react-native-web-app/wiki/4.-Complete-Example)
 
 ## Contributing
